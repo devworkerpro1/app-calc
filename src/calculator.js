@@ -17,6 +17,14 @@ function divide(x,y) {
   return a / b
 }
 
+function squareNumber(x) {
+  return x * x;
+}
+
+function squareRoot(x) {
+  return Math.sqrt(x);
+}
+
 module.exports = {
-  add, subtract, multiply, divide
+  add, subtract, multiply, divide, squareNumber, squareRoot
 }
