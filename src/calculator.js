@@ -12,7 +12,7 @@ function multiply(x,y) {
 
 function divide(x,y) {
   if (x === 0) {
-    throw new Error('Divisioon by zero');
+    throw new Error('Division by zero');
   }
   return a / b
 }
