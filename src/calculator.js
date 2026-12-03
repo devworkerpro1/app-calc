@@ -1,20 +1,20 @@
-function add(x,y) {
+function add(x, y) {
   return x + y;
-};
+}
 
-function subtract(x,y) {
+function subtract(x, y) {
   return x - y;
-};
+}
 
-function multiply(x,y) {
+function multiply(x, y) {
   return x * y;
 }
 
-function divide(x,y) {
-  if (x === 0) {
-    throw new Error('Division by zero');
+function divide(x, y) {
+  if (y === 0) {
+    throw new Error("Division by zero");
   }
-  return a / b
+  return x / y;
 }
 
 function squareNumber(x) {
@@ -26,5 +26,10 @@ function squareRoot(x) {
 }
 
 module.exports = {
-  add, subtract, multiply, divide, squareNumber, squareRoot
-}
+  add,
+  subtract,
+  multiply,
+  divide,
+  squareNumber,
+  squareRoot,
+};
